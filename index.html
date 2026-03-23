@@ -1,0 +1,247 @@
+<!-- QUIZ UNIDAD 3 — LA VÍA Y SUS ELEMENTOS | Moodle compatible -->
+<div style="background:#0d2347;border-radius:16px;padding:36px 40px 32px;margin-bottom:20px;position:relative;overflow:hidden;font-family:Arial,sans-serif;">
+  <div style="position:absolute;top:-50px;right:-50px;width:220px;height:220px;border-radius:50%;background:rgba(26,92,56,0.2);pointer-events:none;"></div>
+  <div style="display:inline-block;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:100px;margin-bottom:18px;">🎓 Quiz Interactivo — Educación Vial Tipo E</div>
+  <div style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#E8903A;margin-bottom:8px;">Unidad 3</div>
+  <div style="font-size:2rem;font-weight:900;color:#ffffff;line-height:1.1;margin-bottom:6px;font-family:Georgia,serif;">La Vía y sus Elementos</div>
+  <div style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:20px;">Clasificación, infraestructura y rutas de Manabí</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;">
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">🎯 Objetivo: Clasificar y Reconocer</span>
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">⚡ Dificultad: Intermedia</span>
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">⏱️ Duración: 20–25 min</span>
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">📊 12 preguntas · 120 pts</span>
+  </div>
+</div>
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:14px;padding:16px 24px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;font-family:Arial,sans-serif;">
+  <div><div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin-bottom:4px;">Tu puntaje</div><div style="font-size:28px;font-weight:800;color:#1B3A6B;" id="score">0 / 120 pts</div></div>
+  <div style="text-align:right;"><div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin-bottom:4px;">Progreso</div><div style="font-size:14px;font-weight:700;color:#C45200;" id="progress">0 de 12 respondidas</div></div>
+</div>
+
+<!-- SECCIÓN A -->
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:#1B3A6B;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🔥 Sección A — Calentamiento</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Preguntas 1–4 · 10 pts c/u</span></div>
+<div style="background:#D5F0E0;border-left:4px solid #1A5C38;border-radius:0 12px 12px 0;padding:12px 18px;margin-bottom:20px;font-family:Arial,sans-serif;"><div style="font-size:13px;color:#085041;font-style:italic;">🗺️ ¡Vamos a conocer el terreno de trabajo del conductor profesional!</div></div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q1">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">1</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Verdadero / Falso · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">La berma o espaldón es un carril adicional habilitado para que los vehículos pesados circulen en caso de congestión.</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q1','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">✅ Verdadero</button>
+    <button onclick="answer('q1','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">❌ Falso</button>
+  </div>
+  <div id="q1-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q2">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">2</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Opción Múltiple · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Cuál es la velocidad máxima establecida para zonas escolares en Ecuador, con o sin señalización activa?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q2','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) 40 km/h</button>
+    <button onclick="answer('q2','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) 30 km/h</button>
+    <button onclick="answer('q2','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) 25 km/h</button>
+    <button onclick="answer('q2','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) 20 km/h</button>
+  </div>
+  <div id="q2-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q3">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">3</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Opción Múltiple · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Qué elemento de la vía tiene la función de dividir sentidos de circulación Y servir de refugio peatonal?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q3','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Bordillo (Contén)</button>
+    <button onclick="answer('q3','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Acera o vereda</button>
+    <button onclick="answer('q3','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Parterre</button>
+    <button onclick="answer('q3','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Badén</button>
+  </div>
+  <div id="q3-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q4">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">4</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Verdadero / Falso · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Las vías arteriales urbanas son las que dan acceso directo a las propiedades y tienen predominio de peatones.</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q4','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">✅ Verdadero</button>
+    <button onclick="answer('q4','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">❌ Falso</button>
+  </div>
+  <div id="q4-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#1A5C38;border-radius:14px;padding:16px 22px;margin-bottom:24px;font-family:Arial,sans-serif;text-align:center;"><div style="font-size:14px;color:#ffffff;font-weight:600;">🌟 ¡Bien arrancado! Ahora vamos con los elementos físicos y las rutas de Manabí.</div></div>
+
+<!-- SECCIÓN B -->
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:#C45200;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🧠 Sección B — Comprensión</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Preguntas 5–8 · 10 pts c/u</span></div>
+<div style="background:#FDEBD0;border-left:4px solid #C45200;border-radius:0 12px 12px 0;padding:12px 18px;margin-bottom:20px;font-family:Arial,sans-serif;"><div style="font-size:13px;color:#993C1D;font-style:italic;">🔍 ¿Conoces los elementos de la vía y sus riesgos en Manabí?</div></div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q5">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">5</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Relación de Columnas · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:6px;line-height:1.5;">Relaciona cada elemento de la vía con su función:</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+    <div style="background:#f7fafd;border-radius:12px;padding:14px;">
+      <div style="font-size:11px;font-weight:700;color:#2E6DA4;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Elemento</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>A.</strong> Calzada</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>B.</strong> Ciclovía</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>C.</strong> Línea de parada</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;"><strong>D.</strong> Badén</div>
+    </div>
+    <div style="background:#f7fafd;border-radius:12px;padding:14px;">
+      <div style="font-size:11px;font-weight:700;color:#C45200;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Función</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>1.</strong> Depresión por donde corren aguas pluviales</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>2.</strong> Exclusiva para bicicletas — prohibido vehículos</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>3.</strong> Zona de detención en semáforo o PARE</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;"><strong>4.</strong> Parte pavimentada destinada a vehículos</div>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q5','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-4, B-2, C-3, D-1</button>
+    <button onclick="answer('q5','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-2, B-4, C-1, D-3</button>
+    <button onclick="answer('q5','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-4, B-3, C-2, D-1</button>
+    <button onclick="answer('q5','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-1, B-2, C-4, D-3</button>
+  </div>
+  <div id="q5-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q6">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">6</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Opción Múltiple · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">En la vía Portoviejo–Quevedo, sector La Cadena, el manual identifica un riesgo específico para conductores Tipo E. ¿Cuál es?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q6','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Puentes con restricciones de peso</button>
+    <button onclick="answer('q6','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Curvas cerradas con peligro de volcamiento si se supera la velocidad permitida</button>
+    <button onclick="answer('q6','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Zonas de trabajo vial permanente</button>
+    <button onclick="answer('q6','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Vías húmedas por lluvia costera</button>
+  </div>
+  <div id="q6-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q7">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">7</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Verdadero / Falso · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">En pendientes pronunciadas, el manual indica que es obligatorio usar el freno motor en bajadas para evitar el sobrecalentamiento de los frenos.</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q7','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">✅ Verdadero</button>
+    <button onclick="answer('q7','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">❌ Falso</button>
+  </div>
+  <div id="q7-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q8">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">8</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Reflexión Rápida · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿A qué distancia mínima del vehículo deben colocarse los triángulos de emergencia al estacionar un vehículo pesado averiado en vía?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q8','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) 20 metros adelante y atrás</button>
+    <button onclick="answer('q8','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) 30 metros adelante y atrás</button>
+    <button onclick="answer('q8','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) 50 metros adelante y atrás del vehículo</button>
+    <button onclick="answer('q8','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) 100 metros adelante y atrás</button>
+  </div>
+  <div id="q8-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#C45200;border-radius:14px;padding:16px 22px;margin-bottom:24px;font-family:Arial,sans-serif;text-align:center;"><div style="font-size:14px;color:#ffffff;font-weight:600;">🚛 ¡Rumbo a la práctica! Situaciones reales en las vías de Manabí.</div></div>
+
+<!-- SECCIÓN C -->
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:#1A5C38;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🚦 Sección C — Aplicación Práctica</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Preguntas 9–11 · 10 pts c/u</span></div>
+<div style="background:#D5F0E0;border-left:4px solid #1A5C38;border-radius:0 12px 12px 0;padding:12px 18px;margin-bottom:20px;font-family:Arial,sans-serif;"><div style="font-size:13px;color:#085041;font-style:italic;">🛣️ Pon en práctica tu conocimiento sobre la vía y sus riesgos específicos.</div></div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q9">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1A5C38;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">9</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Caso Real · 10 pts</div></div>
+  <div style="background:#f7fafd;border-radius:12px;padding:16px;margin-bottom:16px;border-left:4px solid #1A5C38;">
+    <div style="font-size:12px;font-weight:700;color:#1A5C38;margin-bottom:8px;">📍 SITUACIÓN — Ruta Manta–Montecristi, noche</div>
+    <div style="font-size:13px;color:#3a4a5c;line-height:1.7;">Varios vehículos pesados estacionan en la berma de la vía Manta–Montecristi para cargar productos agrícolas. La señalización de precaución es mínima y son las 10 pm.</div>
+  </div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Según las buenas prácticas del manual, ¿cuál es la acción correcta para estacionar en esta situación?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q9','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Estacionar en la calzada si la berma es estrecha</button>
+    <button onclick="answer('q9','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Dejar las luces apagadas para no deslumbrar a otros conductores</button>
+    <button onclick="answer('q9','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Colocar triángulos a 50 metros, encender luces de parqueo, alejarse de la calzada y notificar a la empresa si el vehículo se avería</button>
+    <button onclick="answer('q9','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Es suficiente con encender las luces de emergencia del vehículo</button>
+  </div>
+  <div id="q9-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q10">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1A5C38;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">10</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">¿Qué harías si…? · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Conduces por la zona costera de Manabí y comienza una lluvia intensa. Según el manual, ¿en qué porcentaje puede aumentar tu distancia de frenado y qué debes hacer?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q10','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) 20% — mantener la velocidad pero aumentar la distancia con el vehículo de adelante</button>
+    <button onclick="answer('q10','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Hasta 40% — reducir la velocidad es obligatorio en vías húmedas</button>
+    <button onclick="answer('q10','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) 10% — solo hay que encender las luces bajas</button>
+    <button onclick="answer('q10','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) 60% — es mejor detenerse y esperar que pare la lluvia</button>
+  </div>
+  <div id="q10-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q11">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1A5C38;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">11</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Aplicación · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Llegas a un puente en la vía serranía manabita. La señal indica una restricción de peso. Tu tracto-camión con carga completa supera ese límite. ¿Cuál es la decisión correcta según el manual?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q11','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Cruzar despacio para reducir el impacto sobre el puente</button>
+    <button onclick="answer('q11','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Respetar el tonelaje máximo indicado: no cruzar. Buscar ruta alternativa o descargar parcialmente</button>
+    <button onclick="answer('q11','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Cruzar en horario nocturno cuando hay menos tráfico</button>
+    <button onclick="answer('q11','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) La restricción aplica solo a vehículos de más de 5 ejes</button>
+  </div>
+  <div id="q11-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#534AB7;border-radius:14px;padding:16px 22px;margin-bottom:24px;font-family:Arial,sans-serif;text-align:center;"><div style="font-size:14px;color:#ffffff;font-weight:600;">⭐ ¡Última parada! El desafío final integra todo lo que aprendiste sobre la vía.</div></div>
+
+<!-- BONUS -->
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:linear-gradient(135deg,#C45200,#1B3A6B);color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🏆 BONUS — Pregunta Desafío</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Pregunta 12 · 20 pts</span></div>
+
+<div style="background:#ffffff;border:2px solid #1B3A6B;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q12">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:linear-gradient(135deg,#C45200,#1B3A6B);color:#fff;font-size:12px;font-weight:700;width:34px;height:34px;border-radius:50%;text-align:center;line-height:34px;flex-shrink:0;">🏆</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Integración · 20 pts</div></div>
+  <div style="background:#f0f4ff;border-radius:12px;padding:16px;margin-bottom:16px;border-left:4px solid #1B3A6B;">
+    <div style="font-size:12px;font-weight:700;color:#1B3A6B;margin-bottom:8px;">🚨 ESCENARIO COMPLEJO</div>
+    <div style="font-size:13px;color:#3a4a5c;line-height:1.7;">Son las 3 a.m. en la vía Chone–Quevedo. Estás en una vía rural de 2 carriles. Hay lluvia fuerte, una pendiente pronunciada y una zona de trabajo vial 500 metros adelante.</div>
+  </div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Cuántos factores de riesgo de la infraestructura vial identificados en el manual están presentes simultáneamente en este escenario?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q12','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Uno: solo la lluvia en vía costera</button>
+    <button onclick="answer('q12','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Dos: lluvia y zona de trabajo vial</button>
+    <button onclick="answer('q12','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Tres: vías húmedas (distancia de frenado +40%), pendiente pronunciada (usar freno motor) y zona de trabajo vial (reducir a 30 km/h) — todos identificados como puntos críticos en Manabí</button>
+    <button onclick="answer('q12','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Cuatro: lluvia, pendiente, zona de trabajo y falta de visibilidad nocturna — pero solo la lluvia tiene impacto real</button>
+  </div>
+  <div id="q12-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div id="result-panel" style="display:none;background:#0d2347;border-radius:16px;padding:32px;margin-top:20px;font-family:Arial,sans-serif;text-align:center;">
+  <div style="font-size:40px;margin-bottom:12px;" id="result-emoji">🏆</div>
+  <div style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#E8903A;margin-bottom:8px;">Resultado Final — Unidad 3</div>
+  <div style="font-size:2.2rem;font-weight:900;color:#ffffff;margin-bottom:8px;" id="result-score"></div>
+  <div style="font-size:15px;color:rgba(255,255,255,0.7);margin-bottom:20px;" id="result-msg"></div>
+  <div style="background:rgba(255,255,255,0.08);border-radius:12px;padding:16px;display:inline-block;"><div style="font-size:13px;color:rgba(255,255,255,0.6);">Sindicato de Choferes Profesionales de Manabí · Educación Vial 2025</div></div>
+</div>
+
+<script>
+var scores={},totalQ=12,fb={
+  q1:{correct:'✅ ¡Correcto! FALSO. La berma es SOLO para emergencias. No es carril de circulación ni estacionamiento regular. Usarla sin emergencia es una infracción.',wrong:'❌ Es FALSO. La berma solo se usa en emergencias. No es un carril adicional de circulación.'},
+  q2:{correct:'✅ ¡Exacto! 25 km/h es el límite en zonas escolares, sin importar si hay señalización activa o no. Es un límite permanente.',wrong:'❌ La velocidad en zonas escolares es 25 km/h, con o sin señalización activa. Este límite es permanente y obligatorio.'},
+  q3:{correct:'✅ ¡Muy bien! El parterre es la isla central que divide sentidos de circulación y sirve como refugio peatonal. El bordillo solo separa la acera de la calzada.',wrong:'❌ Es el parterre: la isla central que divide sentidos de circulación y sirve de refugio peatonal. El bordillo solo separa acera de calzada.'},
+  q4:{correct:'✅ ¡Correcto! FALSO. Las vías arteriales son los ejes principales que conectan zonas metropolitanas con flujo continuo. Las que dan acceso a propiedades con predominio peatonal son las vías LOCALES.',wrong:'❌ Es FALSO. Las vías arteriales son los ejes principales con flujo continuo. Las que dan acceso directo a propiedades son las vías LOCALES.'},
+  q5:{correct:'✅ ¡Perfecto! A-4 (calzada=circulación vehículos), B-2 (ciclovía=solo bicicletas), C-3 (línea de parada=detención), D-1 (badén=drenaje aguas).',wrong:'❌ La relación correcta es: A-4 (calzada: parte pavimentada para vehículos), B-2 (ciclovía: exclusiva bicicletas), C-3 (línea de parada: donde se detiene el vehículo), D-1 (badén: drena aguas pluviales).'},
+  q6:{correct:'✅ ¡Correcto! El sector La Cadena en la vía Portoviejo–Quevedo tiene curvas cerradas con alto riesgo de volcamiento si se supera la velocidad permitida.',wrong:'❌ El manual identifica específicamente curvas cerradas con riesgo de volcamiento en el sector La Cadena, vía Portoviejo–Quevedo.'},
+  q7:{correct:'✅ ¡Así es! En pendientes, el freno motor es obligatorio para no sobrecalentar los frenos de tambor o disco. Los frenos calientes pierden efectividad (fading).',wrong:'❌ Es VERDADERO. El manual indica que en pendientes pronunciadas es obligatorio usar el freno motor para no sobrecalentar los frenos convencionales.'},
+  q8:{correct:'✅ ¡Exacto! Los triángulos de emergencia deben colocarse a 50 metros adelante y atrás del vehículo averiado para dar tiempo de reacción a otros conductores.',wrong:'❌ La distancia correcta es 50 metros adelante y atrás del vehículo. Esta distancia asegura que otros conductores tengan tiempo suficiente para reaccionar.'},
+  q9:{correct:'✅ ¡Muy bien! Siempre: triángulos a 50m, luces de parqueo encendidas, alejarse de la calzada y notificar a la empresa. La visibilidad nocturna es crítica.',wrong:'❌ La buena práctica incluye: triángulos a 50m, luces de parqueo, alejarse de la calzada y notificar. Solo las luces de emergencia no son suficientes.'},
+  q10:{correct:'✅ ¡Correcto! En vías húmedas la distancia de frenado aumenta hasta un 40%. Reducir la velocidad es obligatorio, no opcional.',wrong:'❌ El manual indica que en pavimento húmedo la distancia de frenado aumenta hasta un 40%. Reducir velocidad es obligatorio.'},
+  q11:{correct:'✅ ¡Excelente decisión! Respetar la restricción de peso es obligatorio. No cruzar un puente que no soporta el peso del vehículo puede evitar un colapso catastrófico.',wrong:'❌ La decisión correcta es NO cruzar. Las restricciones de peso deben respetarse siempre. Cruzar de igual manera puede causar el colapso del puente.'},
+  q12:{correct:'✅ ¡DESAFÍO SUPERADO! Tres factores simultáneos: vía húmeda (frenado +40%), pendiente (freno motor obligatorio) y zona de trabajo vial (máx 30 km/h). Cada uno por separado ya exige precaución extrema, juntos multiplican el riesgo.',wrong:'❌ Son TRES factores simultáneos del manual: vías húmedas (distancia frenado +40%), pendiente pronunciada (freno motor) y zona de trabajo vial (máx 30 km/h). La nocturnidad lo agrava aún más.'}
+};
+function answer(qId,result,btn){
+  if(scores[qId]!==undefined)return;
+  var ok=result==='correct',pts=qId==='q12'?20:10;
+  scores[qId]=ok?pts:0;
+  var card=document.getElementById(qId);
+  card.querySelectorAll('button').forEach(function(b){b.disabled=true;b.style.cursor='default';b.style.opacity='0.6';});
+  btn.style.opacity='1';btn.style.background=ok?'#D5F0E0':'#FCEBEB';btn.style.borderColor=ok?'#1A5C38':'#A32D2D';btn.style.color=ok?'#085041':'#791F1F';
+  var f=document.getElementById(qId+'-fb');f.style.display='block';f.style.background=ok?'#D5F0E0':'#FCEBEB';f.style.border='1px solid '+(ok?'#5DCAA5':'#F09595');f.style.color=ok?'#085041':'#791F1F';f.innerHTML=fb[qId][ok?'correct':'wrong'];
+  var tot=0,ans=0;for(var k in scores){tot+=scores[k];ans++;}
+  document.getElementById('score').innerText=tot+' / 120 pts';document.getElementById('progress').innerText=ans+' de 12 respondidas';
+  if(ans===totalQ){
+    var pct=Math.round((tot/120)*100),panel=document.getElementById('result-panel');panel.style.display='block';
+    document.getElementById('result-score').innerText=tot+' / 120 pts ('+pct+'%)';
+    var e,m;
+    if(pct>=90){e='🏆';m='¡Sobresaliente! Conoces la vía como la palma de tu mano. Eres un experto en infraestructura vial de Manabí.';}
+    else if(pct>=75){e='⭐';m='¡Muy bien! Dominas los elementos de la vía. Repasa los riesgos específicos de Manabí para completar tu formación.';}
+    else if(pct>=60){e='👍';m='Buen trabajo. Refuerza la clasificación de vías y las medidas de estacionamiento para vehículos pesados.';}
+    else{e='📚';m='Repasa la Unidad 3 con el manual. Presta especial atención a los elementos físicos de la vía y los riesgos en rutas de Manabí.';}
+    document.getElementById('result-emoji').innerText=e;document.getElementById('result-msg').innerText=m;panel.scrollIntoView({behavior:'smooth'});
+  }
+}
+</script>
